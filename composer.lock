@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "666bd5b74fe2d9a518fcbaa5122b6d12",
+    "content-hash": "5c10cf8fe085666920b8e51e71e4d540",
     "packages": [
         {
             "name": "rtcamp/wp-primitives",
@@ -533,16 +533,16 @@
         },
         {
             "name": "php-stubs/wordpress-stubs",
-            "version": "v6.9.4",
+            "version": "v6.9.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-stubs/wordpress-stubs.git",
-                "reference": "90a9412826b9944f93b10bf41d795b5fe68abcd5"
+                "reference": "e102df157accb00e2ca4e2da2bcba93d4c81c841"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-stubs/wordpress-stubs/zipball/90a9412826b9944f93b10bf41d795b5fe68abcd5",
-                "reference": "90a9412826b9944f93b10bf41d795b5fe68abcd5",
+                "url": "https://api.github.com/repos/php-stubs/wordpress-stubs/zipball/e102df157accb00e2ca4e2da2bcba93d4c81c841",
+                "reference": "e102df157accb00e2ca4e2da2bcba93d4c81c841",
                 "shasum": ""
             },
             "conflict": {
@@ -557,8 +557,8 @@
                 "phpstan/phpstan": "^2.1",
                 "phpunit/phpunit": "^9.5",
                 "symfony/polyfill-php80": "*",
-                "szepeviktor/phpcs-psr-12-neutron-hybrid-ruleset": "^1.1.1",
-                "wp-coding-standards/wpcs": "3.1.0 as 2.3.0"
+                "szepeviktor/phpcs-psr-12-neutron-hybrid-ruleset": "^1.2",
+                "wp-coding-standards/wpcs": "3.4.1 as 2.3.0"
             },
             "suggest": {
                 "paragonie/sodium_compat": "Pure PHP implementation of libsodium",
@@ -579,9 +579,9 @@
             ],
             "support": {
                 "issues": "https://github.com/php-stubs/wordpress-stubs/issues",
-                "source": "https://github.com/php-stubs/wordpress-stubs/tree/v6.9.4"
+                "source": "https://github.com/php-stubs/wordpress-stubs/tree/v6.9.12"
             },
-            "time": "2026-05-01T20:36:01+00:00"
+            "time": "2026-12-08T18:53:54+00:00"
         },
         {
             "name": "php-stubs/wp-cli-stubs",
@@ -1112,11 +1112,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.2.16",
+            "version": "2.4.1",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/46a6d9060e5a7763adfcc21ebcb8b504ebdbcb92",
-                "reference": "46a6d9060e5a7763adfcc21ebcb8b504ebdbcb92",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/bbf7021779e4d878e07921175373886dc8464944",
+                "reference": "bbf7021779e4d878e07921175373886dc8464944",
                 "shasum": ""
             },
             "require": {
@@ -1172,7 +1172,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-25T09:31:51+00:00"
+            "time": "2026-12-21T22:18:31+00:00"
         },
         {
             "name": "phpstan/phpstan-phpunit",
@@ -1700,21 +1700,21 @@
         },
         {
             "name": "rtcamp/wp-phpstan",
-            "version": "v1.0.1",
+            "version": "v2.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rtCamp/wp-phpstan.git",
-                "reference": "3252dfb4264f3de4a574201ee7f6ec3c0ad2bc26"
+                "reference": "6a704dc96716b803e86a39d163b9b42e347c212d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rtCamp/wp-phpstan/zipball/3252dfb4264f3de4a574201ee7f6ec3c0ad2bc26",
-                "reference": "3252dfb4264f3de4a574201ee7f6ec3c0ad2bc26",
+                "url": "https://api.github.com/repos/rtCamp/wp-phpstan/zipball/6a704dc96716b803e86a39d163b9b42e347c212d",
+                "reference": "6a704dc96716b803e86a39d163b9b42e347c212d",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.2",
-                "phpstan/phpstan": "^2.0",
+                "phpstan/phpstan": "^2.3",
                 "szepeviktor/phpstan-wordpress": "^2.0"
             },
             "require-dev": {
@@ -1743,7 +1743,7 @@
                 "issues": "https://github.com/rtCamp/wp-tooling/issues",
                 "source": "https://github.com/rtCamp/wp-tooling/tree/main/composer-packages/phpstan"
             },
-            "time": "2026-10-01T18:10:21+00:00"
+            "time": "2026-12-02T11:51:32+00:00"
         },
         {
             "name": "sebastian/cli-parser",
@@ -2958,16 +2958,16 @@
         },
         {
             "name": "szepeviktor/phpstan-wordpress",
-            "version": "v2.0.4",
+            "version": "v2.0.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/szepeviktor/phpstan-wordpress.git",
-                "reference": "84577e2ea1e4c2a95537fe5ea2ac8e18f4ceab1a"
+                "reference": "85b0d6e3457f3a8aeca93ee275666947d4782bb0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/szepeviktor/phpstan-wordpress/zipball/84577e2ea1e4c2a95537fe5ea2ac8e18f4ceab1a",
-                "reference": "84577e2ea1e4c2a95537fe5ea2ac8e18f4ceab1a",
+                "url": "https://api.github.com/repos/szepeviktor/phpstan-wordpress/zipball/85b0d6e3457f3a8aeca93ee275666947d4782bb0",
+                "reference": "85b0d6e3457f3a8aeca93ee275666947d4782bb0",
                 "shasum": ""
             },
             "require": {
@@ -2983,7 +2983,7 @@
                 "phpstan/phpstan-strict-rules": "^2.0",
                 "phpunit/phpunit": "^9.0",
                 "szepeviktor/phpcs-psr-12-neutron-hybrid-ruleset": "^1.0",
-                "wp-coding-standards/wpcs": "3.1.0 as 2.3.0"
+                "wp-coding-standards/wpcs": "3.4.1 as 2.3.0"
             },
             "suggest": {
                 "swissspidy/phpstan-no-private": "Detect usage of internal core functions, classes and methods"
@@ -3015,9 +3015,9 @@
             ],
             "support": {
                 "issues": "https://github.com/szepeviktor/phpstan-wordpress/issues",
-                "source": "https://github.com/szepeviktor/phpstan-wordpress/tree/v2.0.4"
+                "source": "https://github.com/szepeviktor/phpstan-wordpress/tree/v2.0.6"
             },
-            "time": "2026-05-22T16:22:09+00:00"
+            "time": "2026-12-27T22:58:59+00:00"
         },
         {
             "name": "theseer/tokenizer",
