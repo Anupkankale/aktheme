@@ -16,7 +16,7 @@
 	},
 	"require-dev": {
 		"dealerdirect/phpcodesniffer-composer-installer": "1.2.1",
-		"php-stubs/wp-cli-stubs": "^2.12",
+		"php-stubs/wp-cli-stubs": "^3.0",
 		"phpstan/extension-installer": "^1.4",
 		"phpstan/phpstan": "^2.1",
 		"phpstan/phpstan-phpunit": "^2.0",
