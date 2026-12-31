@@ -22,7 +22,7 @@
 		"phpstan/phpstan-phpunit": "^2.0",
 		"phpunit/phpunit": "^9.5",
 		"rtcamp/wp-phpcs": "^1.0",
-		"rtcamp/wp-phpstan": "^1.0",
+		"rtcamp/wp-phpstan": "^2.0",
 		"wp-phpunit/wp-phpunit": "^7.1",
 		"yoast/phpunit-polyfills": "^3.0"
 	},
